@@ -1,0 +1,15 @@
+.openclaw/
+memory/
+state/
+story/.obsidian/
+story/chapters/
+story/drafts/
+story/**/*.json
+story/**/*.js
+chapter_log.md
+character_log.md
+outline_vol1.md
+BOOTSTRAP.md
+HEARTBEAT.md
+IDENTITY.md
+USER.md
